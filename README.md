@@ -1,33 +1,27 @@
-# Cybersecurity Learning Journey
+# My Cybersecurity Learning Journey
 
-Welcome to my cybersecurity learning portfolio!
+Welcome to my cybersecurity portfolio!
 
-I am a Computer Science and Information Systems student at the University of the South Pacific, developing my practical knowledge and skills in cybersecurity through hands-on labs and exercises on TryHackMe.
+I am a Computer Science and Information Systems student at the University of the South Pacific, developing practical cybersecurity skills through TryHackMe.
 
-## Learning Platforms
-- TryHackMe
-
-## Learning Paths
+## Learning Progress
 
 ### Offensive Security
-| Room | Status |
-|---|---|
-| Offensive Security Intro | Completed |
+- [x] Offensive Security Intro
 
 ### Defensive Security
-| Room | Status |
-|---|---|
-| Introduction to Defensive Security | In Progress |
+- [x] Introduction to Defensive Security
 
 ## Skills & Knowledge
 - Cybersecurity fundamentals
-- Offensive security concepts
-- Defensive security concepts
-- Security awareness
-- Practical problem-solving
+- Offensive security
+- Defensive security
+- Identifying suspicious activity
+- Basic security incident response
 
-## Goal
+## Career Goal
 
-To continuously develop my cybersecurity knowledge, gain practical experience and build skills towards a career in Security Operations Centre (SOC) analysis.
+My goal is to develop the practical skills and knowledge required to pursue a career as a Security Operations Centre (SOC) Analyst.
 
-*This repository contains personal learning notes and authorised lab exercises.*
+## Learning Platform
+[TryHackMe](https://tryhackme.com/)
